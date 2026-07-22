@@ -1,5 +1,5 @@
 # 💫 About Me:
-Dream big. Learn every day. Build with passion. As a Final Year Computer Science Engineering student, I believe success comes from consistency, curiosity, and never giving up. My goal is to create technology that makes a difference and grow into a skilled software professional.
+Dream big. Learn every day. Build with passion. As a Final Year Computer Science Engineering student, I believe success comes from consistency, curiosity, and never giving up. My goal is to create technology that makes a difference and grow into a skilled software professional. 
 
 
 ## 🌐 Socials:
